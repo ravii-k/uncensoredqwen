@@ -264,7 +264,7 @@ is downloaded unless you explicitly run `local pull` and confirm.
 ## Documentation
 
 - [Kaggle guide](docs/KAGGLE_GUIDE.md)
-- [MacBook Air M2 with 8 GB](docs/MAC_M2_8GB.md)
+- [MacOS/Window](docs/MAC_M2_8GB.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
 - [Security](docs/SECURITY.md)
 
